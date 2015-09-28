@@ -9,21 +9,22 @@ The PyMSP library has a number of simple methods to make communicating with the 
 
 Number of seconds to wait for a response after sending a command before giving up. Just because a request times out doesn't mean it wasn't received by the flight controller and acted on, although it's a safe bet that it wasn't.
 
+[Back to top](#top)
+
 ## MULTITYPENAMES
 
 	Type: dict {int:str}
 
 Each item in this dictionary is a string representation of the multirotor type, as returned by [`getIdent`](#getident).
 
-## MODERANGENAMES
+[Back to top](#top)
 
-	Type: dict {int:str}
-
-Each item in this dictionary is a string representation of CleanFlight's mode ranges, as returned by [`getModeRanges`](#getmoderanges).
 
 # Get Methods
 
 All of the get methods used by this library return a dict in the format `{key:data}`. The type of data may vary, but the keys are always strings. Keys and values are also guaranteed to be present even if the method fails or if the requested data is not available, in which case the values will be zero.
+
+[Back to top](#top)
 
 ## getAltitude
 
@@ -39,6 +40,8 @@ Returns the current altitude and vertical speed if available.
 		"altitude": (int) - current altitude in cm
 		"vari": (int) - change in altitude in cm/s
 	}
+
+[Back to top](#top)
 
 ## getAnalog
 
@@ -57,6 +60,8 @@ Returns data from analog sensors if configured.
 		"amperage": (int) - current draw
 	}
 
+[Back to top](#top)
+
 ## getAttitude
 
 Returns the devices calculated pitch and roll attitude and heading. Note that these relative values are based on the orientation of the device when it was powered on, not on compass bearing or any other more absolute sensing method.
@@ -73,6 +78,8 @@ Returns the devices calculated pitch and roll attitude and heading. Note that th
 		"heading": (int) - heading (yaw angle) in degrees
 	}
 
+[Back to top](#top)
+
 ## getBoxnames
 
 Returns the checkbox names. I don't think CleanFlight uses this.
@@ -86,6 +93,8 @@ Returns the checkbox names. I don't think CleanFlight uses this.
 	{
 		"boxnames": (str) - list of box names separated by ';'
 	}
+
+[Back to top](#top)
 
 ## getDistanceToHome
 
@@ -101,6 +110,8 @@ Returns the distance and heading to the configured 'home' location. Only availab
 		"distance": (int) - distance to home in meters
 		"heading": (int) - heading to home in degrees
 	}
+
+[Back to top](#top)
 
 ## getGPS
 
@@ -121,6 +132,8 @@ Returns the current GPS coordinate and fix information
 		"speed": (int) - current speed in cm/s
 		"course": (int) - current ground course in 1/10 of a degree
 	}
+
+[Back to top](#top)
 
 ## getIMU
 
@@ -144,9 +157,11 @@ Returns raw IMU data before any calculations or corrections (other than calibrat
 		"magz": (int) - magnetometer z
 	}
 
+[Back to top](#top)
+
 ## getIdent
 
-Returns basic identifying information about the device. See [MULTITYPENAMES](#MULTITYPENAMES) for a list of the string representation of `type`.
+Returns basic identifying information about the device. See [MULTITYPENAMES](#multitypenames) for a list of the string representation of `type`.
 
 ### Args:
 
@@ -158,6 +173,8 @@ Returns basic identifying information about the device. See [MULTITYPENAMES](#MU
 		"version": (int) - MultiWii version
 		"type": (int) - multirotor (or plane) type
 	}
+
+[Back to top](#top)
 
 ## getMisc
 
@@ -183,6 +200,8 @@ Returns noncategorized data.
 		"vbatwarn2": (int) - second battery level warning threshold
 		"vbatcrit": (int) - battery level critical threshold
 	}
+
+[Back to top](#top)
 
 ## getModeRanges
 
@@ -348,6 +367,8 @@ armingChannel = getModeRanges()["ARM"]["channel"]`
 			}
 	}
 
+[Back to top](#top)
+
 ## getMotors
 
 Returns the current PWM signal value sent to each ESC by the flight controller. Note that these values are simply the value sent by the FC and do not necessarily represent motor speed. Motors that are not installed or configured will have a value of zero.
@@ -371,13 +392,26 @@ Returns the current PWM signal value sent to each ESC by the flight controller. 
 
 ## getRC
 
+Returns the RC signal values the flight controller is currently acting on. These could either be from another RC transmitter if one is in use or the last values sent to the flight controller over MSP.
+
 ### Args:
 
 	None
 
 ### Return:
 
-	dict {str:int}
+	{
+		"pitch": (int) - pitch axis signal value
+		"roll": (int) - roll axis signal value
+		"yaw": (int)- roll axis signal value
+		"throttle": (int) - throttle signal value
+		"aux1": (int) - aux 1 signal value
+		"aux2": (int) - aux 2 signal value
+		"aux3": (int) - aux 3 signal value
+		"aux4": (int) - aux 4 signal value
+	}
+
+[Back to top](#top)
 
 ## getServos
 
@@ -399,7 +433,8 @@ Return the current PWM signal sent to each servo. Note that this only represents
 		"servo7": (int) - servo 7 signal value
 		"servo8": (int) - servo 8 signal value
 	}
-		
+
+[Back to top](#top)		
 
 ## getStatus
 
