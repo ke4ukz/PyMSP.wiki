@@ -5,5 +5,6 @@ PyMSP is a Python MultiWii Serial Protocol communication library for radio-contr
   * [[Connection Methods|API:-Connection-Methods]]
   * [[Get Methods|API:-Get-Methods]]
   * [[Set Methods|API:-Set-Methods]]
+  * [[Abstract Methods|API:-Abstract-Methods]]
 * [[Flight Controller Hardware and Firmware]]
 * [[Useful Links]]
