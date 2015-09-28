@@ -143,7 +143,7 @@ Returns raw IMU data before any calculations or corrections (other than calibrat
 		"magz": (int) - magnetometer z
 	}
 
-## [getIdent]
+## getIdent
 
 Returns basic identifying information about the device. See [MULTITYPENAMES](#MULTITYPENAMES) for a list of the string representation of `type`.
 
