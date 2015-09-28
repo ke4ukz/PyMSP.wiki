@@ -48,9 +48,9 @@ Returns the devices calculated pitch and roll attitude and heading. Note that th
 ### Return:
 
 	{
-		"angx": (int) - roll angle in tenths of a degree
-		"angy": (int) - pitch angle in tenths of a degree
-		"heading": (int) - heading (yaw angle) in degrees
+		"angx": (int) - roll angle in degrees (+/- 180); right is positive
+		"angy": (int) - pitch angle in degrees (+/- 90); down is positive
+		"heading": (int) - heading (yaw angle) in degrees (+/- 180); right is positive
 	}
 
 [Back to top](#top)
