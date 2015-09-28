@@ -5,3 +5,4 @@ The PyMSP library has a number of simple methods to make communicating with the 
 * [[Connection Methods|API:-Connection-Methods]]
 * [[Get Methods|API:-Get-Methods]]
 * [[Set Methods|API:-Set-Methods]]
+* [[Abstract Methods|API:-Abstract-Methods]]
