@@ -417,3 +417,5 @@ Returns some general status information from the flight controller.
 		"flag": (int) - flag for checkboxes; probably not used by CleanFlight
 		"currentset": (int) - current configuration setting
 	}
+
+[Back to top](#attributes)
