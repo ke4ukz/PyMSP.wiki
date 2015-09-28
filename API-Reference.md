@@ -18,7 +18,7 @@ Each item in this dictionary is a string representation of the multirotor type, 
 
 	Type: dict {int:str}
 
-Each item in this dictionary is a string representation of CleanFlight's mode ranges, as returned by [`getModeRanges`](#getModeRanges).
+Each item in this dictionary is a string representation of CleanFlight's mode ranges, as returned by [`getModeRanges`](#getmoderanges).
 
 # Get Methods
 
