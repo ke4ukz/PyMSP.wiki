@@ -1,5 +1,3 @@
-# Useful Links
-
 These are some links to sites I found useful while developing this library:
 * MultiWii Serial Protocol command information: http://www.multiwii.com/wiki/index.php?title=Multiwii_Serial_Protocol
 * CleanFlight MSP extensions: http://shipow.github.io/cleanflight-web/docs/api/msp_extensions/
