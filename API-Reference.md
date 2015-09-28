@@ -1,4 +1,3 @@
-[][top]
 The PyMSP library has a number of simple methods to make communicating with the flight controller easier. This is a list of all public methods and attributes for the library.
 
 #Attributes
@@ -419,4 +418,3 @@ Returns some general status information from the flight controller.
 		"currentset": (int) - current configuration setting
 	}
 
-[Back to top](top)
