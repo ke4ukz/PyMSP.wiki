@@ -12,7 +12,7 @@ Number of seconds to wait for a response after sending a command before giving u
 
 	Type: dict {int:str}
 
-Each item in this dictionary is a string representation of the multirotor type, as returned by [`getIdent`](#getIdent).
+Each item in this dictionary is a string representation of the multirotor type, as returned by [`getIdent`](#getident).
 
 ## MODERANGENAMES
 
