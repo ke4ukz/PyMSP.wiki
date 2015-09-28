@@ -12,7 +12,7 @@ Number of seconds to wait for a response after sending a command before giving u
 
 	Type: dict {int:str}
 
-Each item in this dictionary is a string representation of the multirotor type, as returned by [`getInfo`](#getInfo).
+Each item in this dictionary is a string representation of the multirotor type, as returned by [`getIdent`](#getIdent).
 
 ## MODERANGENAMES
 
@@ -143,7 +143,7 @@ Returns raw IMU data before any calculations or corrections (other than calibrat
 		"magz": (int) - magnetometer z
 	}
 
-## getIdent
+## [getIdent]
 
 Returns basic identifying information about the device. See [MULTITYPENAMES](#MULTITYPENAMES) for a list of the string representation of `type`.
 
@@ -195,7 +195,10 @@ Each mode in the "outer" dictionary contains a dictionary with the following val
 		"end": (int) - the highest value that will trigger the mode
 	}
 
-Example: `armingChannel = getModeRanges()["ARM"]["channel"]`
+Example:
+```python
+armingChannel = getModeRanges()["ARM"]["channel"]`
+```
 
 ### Args:
 
